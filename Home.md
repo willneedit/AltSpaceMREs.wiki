@@ -13,3 +13,5 @@ Additional parameters can be provided in an URL encoded form like `ws://host.ser
 ## Control connection
 
 Multiplexed into the exported communication endpoint - the port `AltspaceMREs` export to the outside world - it is possible to employ control connections to the embedded applets. Again the possible endpoints are configured in `dispatch.ts` to transfer control of the WebSocket connection to a given applet. The control connections are reached via `ws://host.service.of.the.mre/control?name=applet` .
+
+**Caveat:** The multiplexing of the control connection is done with internal HTTP proxying - the MRE websocket's baseUrl is set to localhost and thus cannot be used as reference for serving embedded content. _Mitigation_ - Use a different hosting service for static files; that also takes off the heat of the node.js hosting service and saves some computrons.

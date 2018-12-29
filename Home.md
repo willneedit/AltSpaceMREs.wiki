@@ -1,0 +1,15 @@
+# AltspaceMREs
+
+The basic concept (and to make it more palatable to external hosting) was to provide a single app which bundles all the other apps into one single instance. Especially for the 'Gate, this also enables the means of inter-app communication and central registry - since it's a single node.js instance hosting all of them.
+
+## App selection
+
+The selection logic is in `dispatch.ts`, which selects a given app out of a name list. MRE URLs are provided in the form of `ws://host.service.of.the.mre/app?name=applet`, where `applet` is one of the names provided in `dispatch.ts`.
+
+### Additional parameters
+
+Additional parameters can be provided in an URL encoded form like `ws://host.service.of.the.mre/app?name=applet&id=this%20is%20a%20test`, in key/value pairs, they will be passed as a mapping into the called applet.
+
+## Control connection
+
+Multiplexed into the exported communication endpoint - the port `AltspaceMREs` export to the outside world - it is possible to employ control connections to the embedded applets. Again the possible endpoints are configured in `dispatch.ts` to transfer control of the WebSocket connection to a given applet. The control connections are reached via `ws://host.service.of.the.mre/control?name=applet` .

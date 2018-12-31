@@ -11,6 +11,8 @@ This document describes the steps needed to set up an own 'Gate in your AltVR wo
 1. The ID of the worldspace (When being logged in, it's listed as 'Space' in the 'About' tab of the Settings menu)
 1. You having AltspaceVR started in 2D mode (not really a requirement, but makes editing so much easier :)
 
+NOTE: **The homespace doesn't work, you need to edit the enclosure settings.**
+
 ## Preparation
 
 Note down three links:
@@ -24,6 +26,7 @@ Note down three links:
 ## Place the MRE's
 
 With the Space Editor in the worldspace,
+
 1. use the first link in the previous section to place an MRE featuring the Gate itself. **Note down the coordinates and rotation**
 1. Use the second link in the previous section to place an MRE featuring the dialing computer
 

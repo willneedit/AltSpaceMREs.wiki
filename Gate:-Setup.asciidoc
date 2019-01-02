@@ -8,7 +8,6 @@ This document describes the steps needed to set up an own 'Gate in your AltVR wo
 
 1. A worldspace you own or have access to its properties (the ones listed on AltVR's web page when you edit items like the access list, the privacy status and so on)
 1. Enough space in the given worldspace (the device is 6.8 meters in diameter, so plan accordingly)
-1. The ID of the worldspace (When being logged in, it's listed as 'Space' in the 'About' tab of the Settings menu)
 1. You having AltspaceVR started in 2D mode (not really a requirement, but makes editing so much easier :)
 
 NOTE: **The homespace doesn't work, you need to edit the enclosure settings.**
@@ -17,11 +16,9 @@ NOTE: **The homespace doesn't work, you need to edit the enclosure settings.**
 
 Note down three links:
 
-1. `ws://willneedit-mre.openode.io/app?name=stargate&location=myWorldSpace`
-1. `ws://willneedit-mre.openode.io/app?name=sgdialcomp&location=myWorldSpace`
-1. `http://willneedit-mre.openode.io/stargate/portal.html?location=myWorldSpace`
-
-**Replace `myWorldSpace` with the ID of your own worldspace as given in Requirements.3**
+1. `ws://willneedit-mre.openode.io/app?name=stargate`
+1. `ws://willneedit-mre.openode.io/app?name=sgdialcomp`
+1. `http://willneedit-mre.openode.io/stargate/portal.html`
 
 ## Place the MRE's
 
@@ -59,14 +56,14 @@ On AltVR's web page, go to the Edit page for the world and place the following i
         "z": 1280
       },
       "admin_locked": true,
-      "initial_url": "http://willneedit-mre.openode.io/stargate/portal.html?location=myWorldSpace"
+      "initial_url": "http://willneedit-mre.openode.io/stargate/portal.html"
     }
   ]
 }
 --------------------------
 
- * **Again, replace `myWorldSpace` with the ID of the worldspace you noted down earlier. Then, replace the position and rotation with the coordinates you noted down earlier.**
- * **If you have more enclosures in your worldspace (like Shane's Editor or the video player), edit the override accordingly.**
+1. Edit the position and rotation to match the values you noted down from placing the Gate.
+1. **If you have more enclosures in your worldspace (like Shane's Editor or the video player), edit the override accordingly.**
 
 ## Now reset the space.
 
@@ -85,9 +82,13 @@ Arriving there, you should be able to use the 'Gate address the dialing computer
 1. `Error: Cannot establish wormhole - no endpoint` - Typically an invalid Gate address. At the moment, though, the gate network isn't persistent and after a restart, 'Gates only get registered as soon as the given worlds are visited at least once.
 1. The vortex doesn't line up with the gate - Check the coordinates of the enclosure. Make sure they match those of the 'Gate itself.
 
+### Advanced options
+
+1. If the auto-detect doesn't work for some reason, all three components accept a "location" parameter which would take the ID of the Worldspace as seen in the Settings.
+1. All three components all take an "id" parameter, allowing to override the auto-generated Gate ID
+
 ### Future plans
 
-* Sprucing up the vortex (add the ripple effect and a nice starting animation)
 * Sprucing up the dialing computer
 * Persistent database for the gate network so that a reboot doesn't clear it out
 * Maybe a bootstrap file with locations

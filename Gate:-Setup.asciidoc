@@ -16,9 +16,11 @@ NOTE: **The homespace doesn't work, you need to edit the enclosure settings.**
 
 Note down three links:
 
-1. `ws://willneedit-mre.openode.io/app?name=stargate`
-1. `ws://willneedit-mre.openode.io/app?name=sgdialcomp`
-1. `http://willneedit-mre.openode.io/stargate/portal.html`
+1. `ws://willneedit-mre.herokuapp.com/app?name=stargate`
+1. `ws://willneedit-mre.herokuapp.com/app?name=sgdialcomp`
+1. `http://willneedit-mre.herokuapp.com/stargate/portal.html`
+
+NOTE: **Switched hosting providers**
 
 ## Place the MRE's
 
@@ -87,10 +89,12 @@ Arriving there, you should be able to use the 'Gate address the dialing computer
 1. If the auto-detect doesn't work for some reason, all three components accept a "location" parameter which would take the ID of the Worldspace as seen in the Settings.
 1. All three components all take an "id" parameter, allowing to override the auto-generated Gate ID
 
+### Advanced usage
+
+1. A list of gate addresses is provided at https://willneedit-mre.herokuapp.com/SGNetwork.json
+
 ### Future plans
 
 * Sprucing up the dialing computer
-* Persistent database for the gate network so that a reboot doesn't clear it out
-* Maybe a bootstrap file with locations
 * A dynamically generated web page listing gate addresses and locations - or exporting them as JSON
 * Different makes and models for the dialer and the gate itself!

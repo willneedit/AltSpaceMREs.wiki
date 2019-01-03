@@ -96,5 +96,4 @@ Arriving there, you should be able to use the 'Gate address the dialing computer
 ### Future plans
 
 * Sprucing up the dialing computer
-* A dynamically generated web page listing gate addresses and locations - or exporting them as JSON
 * Different makes and models for the dialer and the gate itself!

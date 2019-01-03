@@ -58,7 +58,7 @@ On AltVR's web page, go to the Edit page for the world and place the following i
         "z": 1280
       },
       "admin_locked": true,
-      "initial_url": "http://willneedit-mre.openode.io/stargate/portal.html"
+      "initial_url": "http://willneedit-mre.herokuapp.com/stargate/portal.html"
     }
   ]
 }

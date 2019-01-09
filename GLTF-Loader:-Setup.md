@@ -4,7 +4,7 @@
 
 ## Setup
 
-It's easy. Let's say you have an object residing at https://willneedit.github.io/MRE/misc/Drider_Baking.glb (yup, that's the monster I've put on display in my homespace), you'd need to create an MRE and use the following URL to configure it.
+It's easy. Let's say you have an object residing at https://willneedit.github.io/misc/Drider_Baking.glb (yup, that's the monster I've put on display in my homespace), you'd need to create an MRE and use the following URL to configure it.
 
 `ws://willneedit-mre.herokuapp.com/app?name=gltf&gltf=https://willneedit.github.io/MRE/misc/Drider_Baking.glb`
 

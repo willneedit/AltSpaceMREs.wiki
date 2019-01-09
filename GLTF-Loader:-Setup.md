@@ -14,6 +14,16 @@ It's easy. Let's say you have an object residing at https://willneedit.github.io
 
 If you have an *animated* model using bone/armature animation, it *might* be possible to put it on display as well. Add `&animate` (or `&animate=animationName` if your animation has a distinct name) to the end of the URL, and it should work.
 
+## I've found that cool thing on the 'net and...
+
+**Hold a second**. Make sure of the following:
+
+1. Is it your artwork? Did you sculpt/build it? Then it's okay.
+1. Does the author allow to download *and redistribute* it in accordance to your intended purpose? If you want to promote something with it and the author only allows non-commercial usage, it'd be **NOT** okay.
+1. Does the author allow to put it on display in your webpage in accordance to your intended purpose? Same thing.
+
+If you come here and cannot answer one of the above points with 'then it's okay', **DON'T**. Putting up artwork you don't hold copyrights over and you don't that the permission to use could get you in legal trouble, on top of being a breach in Altspace's TOS.
+
 ## Troubleshooting
 
 ### *Doesn't show anything at all*

@@ -24,7 +24,7 @@ The hosting service deploying your object needs to allow CORS (Cross origin requ
 
 1. Look at your account settings of the site *you host the model from* and see if there is a setting to allow cross-origin requests and turn it on.
 1. Bug your provider's admin to have this setting turned on for you (Depends on the provider)
-1. Look for a different file provider which would allow CORS. GitHub Pages for example does.
+1. Look for a different file provider which would allow CORS.
 1. (*programming skills needed*) Take the snippet from https://github.com/willneedit/AltSpaceMREs/blob/master/src/gltf/gltf_main.ts to host an MRE and the object in question yourself.
 
 ### *Animation doesn't play*

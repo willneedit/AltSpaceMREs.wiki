@@ -24,6 +24,8 @@ If you have an *animated* model using bone/armature animation, it *might* be pos
 
 If you come here and cannot answer one of the above points with 'then it's okay', **DON'T**. Putting up artwork you don't hold copyrights over and you don't that the permission to use could get you in legal trouble, on top of being a breach in Altspace's TOS.
 
+It goes without saying that it's about the same rules which apply to photos being uploaded and put on display within Altspace.
+
 ## Troubleshooting
 
 ### *Doesn't show anything at all*
@@ -39,3 +41,11 @@ The hosting service deploying your object needs to allow CORS (Cross origin requ
 
 ### *Animation doesn't play*
 Animations are still a bit iffy. As far as I've seen, only bone animations work. Trying to animate something using position/rotation/scale or using morphing targets for vertex animations simply fail to work. Same as with the animation names. If the model provides no name, the animation is addressed as 'animation:0' as far as I've seen.
+
+### Internals
+This section is only of interest to whoever needs to distinguish between 'downloading' and 'putting on display' and things like this.
+
+1. The world builder who put up the object provided the URL to the object's data itself.
+1. The MRE gets started by the Altspace client of the visiting user and *instructs* the client to load the given object in memory and put it on display. This is comparable to an image link provided on an ordinary web page loaded by the browser.
+1. The MRE *does not* download the model itself.
+

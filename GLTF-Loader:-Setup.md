@@ -14,7 +14,18 @@ It's easy. Let's say you have an object residing at https://willneedit.github.io
 
 If you have an *animated* model using bone/armature animation, it *might* be possible to put it on display as well. Add `&animate` (or `&animate=animationName` if your animation has a distinct name) to the end of the URL, and it should work.
 
-### Troubleshooting
+## Troubleshooting
 
-1. *Doesn't show anything at all*: Errors regarding the loading of the objects are completely disregarded by now. They're already working on it. But if you see nothing, it's most probably because there's an error in the object's URL you provided or the hosting server is down.
-1. *Animation doesn't play*: Animations are still a bit iffy. As far as I've seen, only bone animations work. Trying to animate something using position/rotation/scale or using morphing targets for vertex animations simply fail work. Same as with the animation names. If the model provides no name, the animation is addressed as 'animation:0' as far as I've seen.
+### *Doesn't show anything at all*
+Errors regarding the loading of the objects are completely disregarded by now. They're already working on it. But if you see nothing, it's most probably because there's an error in the object's URL you provided or the hosting server is down. Though, if you're sure the URL is correct and you *can* download the model using your browser, see below.
+
+### *The object can be downloaded in the browser, but still doesn't show*
+The hosting service deploying your object needs to allow CORS (Cross origin requests). Github Pages do allow those, that's why this works for the example, but other sites may not. There are several things you can try:
+
+1. Look at your account settings of the site *you host the model from* and see if there is a setting to allow cross-origin requests and turn it on.
+1. Bug your provider's admin to have this setting turned on for you (Depends on the provider)
+1. Look for a different file provider which would allow CORS. GitHub Pages for example does.
+1. (*programming skills needed*) Take the snippet from https://github.com/willneedit/AltSpaceMREs/blob/master/src/gltf/gltf_main.ts to host an MRE and the object in question yourself.
+
+### *Animation doesn't play*
+Animations are still a bit iffy. As far as I've seen, only bone animations work. Trying to animate something using position/rotation/scale or using morphing targets for vertex animations simply fail work. Same as with the animation names. If the model provides no name, the animation is addressed as 'animation:0' as far as I've seen.

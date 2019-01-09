@@ -28,4 +28,4 @@ The hosting service deploying your object needs to allow CORS (Cross origin requ
 1. (*programming skills needed*) Take the snippet from https://github.com/willneedit/AltSpaceMREs/blob/master/src/gltf/gltf_main.ts to host an MRE and the object in question yourself.
 
 ### *Animation doesn't play*
-Animations are still a bit iffy. As far as I've seen, only bone animations work. Trying to animate something using position/rotation/scale or using morphing targets for vertex animations simply fail work. Same as with the animation names. If the model provides no name, the animation is addressed as 'animation:0' as far as I've seen.
+Animations are still a bit iffy. As far as I've seen, only bone animations work. Trying to animate something using position/rotation/scale or using morphing targets for vertex animations simply fail to work. Same as with the animation names. If the model provides no name, the animation is addressed as 'animation:0' as far as I've seen.

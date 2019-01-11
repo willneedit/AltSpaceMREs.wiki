@@ -65,7 +65,7 @@ On AltVR's web page, go to the Edit page for the world and place the following i
 --------------------------
 
 1. Edit the position and rotation to match the values you noted down from placing the Gate.
-1. **If you have more enclosures in your worldspace (like Shane's Editor or the video player), edit the override accordingly.**
+1. **If you have more enclosures in your worldspace (like Shane's Editor or the video player), edit the override accordingly, as shown below.**
 
 ## Now reset the space.
 
@@ -88,10 +88,70 @@ Arriving there, you should be able to use the 'Gate address the dialing computer
 
 1. If the auto-detect doesn't work for some reason, all three components accept a "location" parameter which would take the ID of the Worldspace as seen in the Settings.
 1. All three components all take an "id" parameter, allowing to override the auto-generated Gate ID
+1. To include the Gate in a world which already houses enclosures, use an override like the following:
+
+--------------------------
+{
+  "enclosures": [
+    {
+      "position": {
+        "x": 5,
+        "y": 4,
+        "z": 10
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 100,
+        "y": 100,
+        "z": 100
+      },
+      "dimensions": {
+        "x": 1280,
+        "y": 720,
+        "z": 1280
+      },
+      "admin_locked": true,
+      "initial_url": "http://willneedit-mre.herokuapp.com/stargate/portal.html"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 100,
+        "y": 100,
+        "z": 100
+      },
+      "dimensions": {
+        "x": 1280,
+        "y": 720,
+        "z": 1280
+      },
+      "admin_locked": true,
+      "initial_url": "http://shanesedit.org"
+    }
+  ]
+}
+--------------------------
+This example covers the most common use case, adding a portal in a space already featuring Shane's Editor.
+
+1. Again, edit the coordinates and the rotation in the **first** enclosure (pointing to the portal.html) to match the position of the gate ring.
+1. When you're satisfied with the world you built in Shane's Editor, replace the link `http://shanesedit.org` with the link to the scene as provided by Shane's Editor itself on the screen loading page.
 
 ### Advanced usage
 
-1. A list of gate addresses is provided at https://willneedit-mre.herokuapp.com/SGNetwork.json
+1. [.line-through]#A list of gate addresses is provided at https://willneedit-mre.herokuapp.com/SGNetwork.json# *currently undergoing change, page is only showing the list of bootstrapped locations, not the current database contents*
 
 ### Future plans
 

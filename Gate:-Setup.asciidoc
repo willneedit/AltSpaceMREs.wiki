@@ -10,66 +10,34 @@ This document describes the steps needed to set up an own 'Gate in your AltVR wo
 1. Enough space in the given worldspace (the device is 6.8 meters in diameter, so plan accordingly)
 1. You having AltspaceVR started in 2D mode (not really a requirement, but makes editing so much easier :)
 
-NOTE: **The homespace doesn't work, you need to edit the enclosure settings.**
-
 ## Preparation
 
 Note down three links:
 
 1. `ws://willneedit-mre.herokuapp.com/app?name=stargate`
 1. `ws://willneedit-mre.herokuapp.com/app?name=sgdialcomp`
-1. `http://willneedit-mre.herokuapp.com/stargate/portal.html`
-
-NOTE: **Switched hosting providers**
+1. `https://willneedit-mre.herokuapp.com/register.html`
 
 ## Place the MRE's
 
 With the Space Editor in the worldspace,
 
-1. use the first link in the previous section to place an MRE featuring the Gate itself. **Note down the coordinates and rotation**
-1. Use the second link in the previous section to place an MRE featuring the dialing computer
+1. use the first link in the previous section to place an MRE featuring the Gate itself.
+1. Use the second link in the previous section to place an MRE featuring the dialing computer.
 
-## Modify the world definition
+## Register the gate
 
-On AltVR's web page, go to the Edit page for the world and place the following into the override section to create a single enclosure housing the wormhole's event horizon.
+1. Open the third link in your browser *inside AltspaceVR*
 
---------------------------
-{
-  "enclosures": [
-    {
-      "position": {
-        "x": 0,
-        "y": 0,
-        "z": 0
-      },
-      "rotation": {
-        "x": 0,
-        "y": 0,
-        "z": 0
-      },
-      "scale": {
-        "x": 100,
-        "y": 100,
-        "z": 100
-      },
-      "dimensions": {
-        "x": 1280,
-        "y": 720,
-        "z": 1280
-      },
-      "admin_locked": true,
-      "initial_url": "http://willneedit-mre.herokuapp.com/stargate/portal.html"
-    }
-  ]
-}
---------------------------
+You should see the Gate and the Dial Computer's session ID's listed, together with the caption "unregistered", below that, you should see the gate address, the world space's ID and another caption "unregistered" as well as a "Register" button at the bottom.
 
-1. Edit the position and rotation to match the values you noted down from placing the Gate.
-1. **If you have more enclosures in your worldspace (like Shane's Editor or the video player), edit the override accordingly, as shown below.**
+If one of these entries is missing, re-enter the space.
 
-## Now reset the space.
+Once you click on the "Register" button, the captions for the Dial Computer and the Gate should change to the gate address, and the caption for the world should change from "unregistered" to "unlocked".
 
-The dialing computer should announce its readiness and give out the address of your new 'Gate. Note that down.
+All set.
+
+The dialing computer should announce its readiness and give out the address of your new 'Gate.
 
 ## Test and troubleshooting
 
@@ -80,78 +48,7 @@ Arriving there, you should be able to use the 'Gate address the dialing computer
 **Error messages**
 
 1. Gate doesn't spin up - The dialing computer is not connected to the 'Gate. Make sure that both have the same `location` parameter in their URLs.
-1. `Error: Cannot establish wormhole - gate unpowered` - The enclosure is missing or its webpage isn't loaded. If it is, make sure that the `location` parameter matches up with the one of your 'Gate, and reset your worldspace from the 'Moderate' part of the settings.
-1. `Error: Cannot establish wormhole - no endpoint` - Typically an invalid Gate address. At the moment, though, the gate network isn't persistent and after a restart, 'Gates only get registered as soon as the given worlds are visited at least once.
-1. The vortex doesn't line up with the gate - Check the coordinates of the enclosure. Make sure they match those of the 'Gate itself.
-
-### Advanced options
-
-1. If the auto-detect doesn't work for some reason, all three components accept a "location" parameter which would take the ID of the Worldspace as seen in the Settings.
-1. All three components all take an "id" parameter, allowing to override the auto-generated Gate ID
-1. To include the Gate in a world which already houses enclosures, use an override like the following:
-
---------------------------
-{
-  "enclosures": [
-    {
-      "position": {
-        "x": 5,
-        "y": 4,
-        "z": 10
-      },
-      "rotation": {
-        "x": 0,
-        "y": 0,
-        "z": 0
-      },
-      "scale": {
-        "x": 100,
-        "y": 100,
-        "z": 100
-      },
-      "dimensions": {
-        "x": 1280,
-        "y": 720,
-        "z": 1280
-      },
-      "admin_locked": true,
-      "initial_url": "http://willneedit-mre.herokuapp.com/stargate/portal.html"
-    },
-    {
-      "position": {
-        "x": 0,
-        "y": 0,
-        "z": 0
-      },
-      "rotation": {
-        "x": 0,
-        "y": 0,
-        "z": 0
-      },
-      "scale": {
-        "x": 100,
-        "y": 100,
-        "z": 100
-      },
-      "dimensions": {
-        "x": 1280,
-        "y": 720,
-        "z": 1280
-      },
-      "admin_locked": true,
-      "initial_url": "http://shanesedit.org"
-    }
-  ]
-}
---------------------------
-This example covers the most common use case, adding a portal in a space already featuring Shane's Editor.
-
-1. Again, edit the coordinates and the rotation in the **first** enclosure (pointing to the portal.html) to match the position of the gate ring.
-1. When you're satisfied with the world you built in Shane's Editor, replace the link `http://shanesedit.org` with the link to the scene as provided by Shane's Editor itself on the screen loading page.
-
-### Advanced usage
-
-1. [.line-through]#A list of gate addresses is provided at https://willneedit-mre.herokuapp.com/SGNetwork.json# *currently undergoing change, page is only showing the list of bootstrapped locations, not the current database contents*
+1. `Error: Cannot establish wormhole - no endpoint` - Typically an invalid Gate address.
 
 ### Future plans
 

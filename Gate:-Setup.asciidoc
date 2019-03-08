@@ -25,6 +25,8 @@ With the Space Editor in the worldspace,
 1. use the first link in the previous section to place an MRE featuring the Gate itself.
 1. Use the second link in the previous section to place an MRE featuring the dialing computer.
 
+_Since the items are already featured, you can reach them from your AltspaceVR's account webpage under "More->MRE", and copy the links to your clipboard for easy inclusion in the Space Editor._
+
 ## Register the gate
 
 1. Open the third link in your browser *inside AltspaceVR*
